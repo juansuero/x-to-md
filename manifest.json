@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "X to Markdown",
+  "version": "1.0.0",
+  "description": "Convierte posts, hilos y artículos de X (Twitter) a Markdown. 100% local y gratis.",
+  "permissions": ["activeTab", "scripting", "clipboardWrite", "downloads"],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*",
+    "https://mobile.x.com/*",
+    "https://mobile.twitter.com/*"
+  ],
+  "action": {
+    "default_title": "X to Markdown",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*",
+        "https://mobile.x.com/*",
+        "https://mobile.twitter.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

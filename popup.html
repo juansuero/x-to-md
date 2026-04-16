@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>X to Markdown</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>X → Markdown</h1>
+    <p class="sub">Convierte posts, hilos y artículos a Markdown. 100% local.</p>
+  </header>
+
+  <section class="mode">
+    <label><input type="radio" name="mode" value="thread" checked /> Hilo</label>
+    <label><input type="radio" name="mode" value="single" /> Solo este post</label>
+    <label><input type="radio" name="mode" value="page" /> Todo lo visible</label>
+  </section>
+
+  <section class="actions">
+    <button id="extract" class="primary">Extraer</button>
+    <button id="copy" disabled>Copiar</button>
+    <button id="download" disabled>Descargar .md</button>
+  </section>
+
+  <section class="status" id="status">Abre un post, hilo o artículo en x.com y pulsa <b>Extraer</b>.</section>
+
+  <textarea id="output" spellcheck="false" placeholder="El Markdown aparecerá aquí…"></textarea>
+
+  <footer>
+    <span id="count"></span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
